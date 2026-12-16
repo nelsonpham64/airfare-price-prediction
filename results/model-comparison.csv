@@ -1,0 +1,4 @@
+model,validation_rows,rmse_inr,r_squared
+Multiple linear regression,3604,2534.4546,0.2889
+Regression tree,3604,2202.5371,0.4629
+K-nearest neighbors (k=9),3604,1770.1971,0.6531

@@ -2,7 +2,7 @@
 
 How well can route, schedule and booking lead time predict a SpiceJet economy fare? **K-nearest neighbors reduced validation RMSE by 30.2%** compared with linear regression across the same 3,604 validation listings.
 
-[Portfolio case study](https://nelsonpham64.github.io/airfare-project.html) · [Excel workbook](analysis/Clean_Dataset.xlsx) · [Original group presentation](presentation/ISDS-474-Final-Project.pptx)
+[Portfolio case study](https://nelsonpham64.github.io/airfare-project.html) · [Validation metrics (CSV)](results/model-comparison.csv)
 
 ## My contribution
 
@@ -22,7 +22,7 @@ The original slides attribute the tree’s validation scores to linear regressio
 
 ## Follow the analysis
 
-Download the workbook and open it in Excel to inspect the saved results. Rerunning the models requires the XLMiner add-in.
+The steps below document the original Excel workbook. Sheet names are included to trace the reported results. This repository shares summary results only.
 
 1. Compare **Clean_Dataset (Original)** with **Dataset (Cleaned)**. I reviewed missing values and unusual fares, retained plausible extremes and excluded row ID and flight number from modeling. Airline and cabin class were constant.
 2. Review **Correlation Table**. The 21 predictors include 19 binary indicators for route, departure and arrival times, and stops, plus duration and days until departure. Night and late-night arrivals share the same encoding.
@@ -36,4 +36,4 @@ The first split in **RT_BestTree1** separated departures within 14 days (average
 
 ## Credits
 
-ISDS 474 team: Otabek Buranov, Nelson Pham, Selena Chik, Martin Miller, Dominick Maloney and Isaac Lee. The presentation preserves the original group work. The slide preview comes from slide 14.
+ISDS 474 team: Otabek Buranov, Nelson Pham, Selena Chik, Martin Miller, Dominick Maloney and Isaac Lee. The slide preview comes from slide 14 of our original presentation.
