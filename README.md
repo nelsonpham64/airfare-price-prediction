@@ -2,7 +2,7 @@
 
 How well can route, schedule and booking lead time predict a SpiceJet economy fare? **K-nearest neighbors reduced validation RMSE by 30.2%** compared with linear regression across the same 3,604 validation listings.
 
-[Portfolio case study](https://nelsonpham64.github.io/airfare-project.html) · [Validation metrics (CSV)](results/model-comparison.csv)
+[Portfolio case study](https://nelsonpham64.github.io/airfare-project.html) · [Excel workbook](data/Airfare.xlsx) · [Validation metrics (CSV)](results/model-comparison.csv)
 
 ## My contribution
 
@@ -20,9 +20,15 @@ The original slides attribute the tree’s validation scores to linear regressio
 
 ![XLMiner settings and validation results for k from 1 through 10](images/airfare-knn.png)
 
+## Data and screenshots
+
+The [original listings](data/flights.csv) and [encoded predictors and prices](data/encoded.csv) contain all 9,011 observations used for modeling. The compact Excel workbook includes both datasets and a validation summary. It omits the add-in’s generated reports and stored models.
+
+![Distribution plots for duration, price and days until departure](images/distributions.png)
+
 ## Follow the analysis
 
-The steps below document the original Excel workbook. Sheet names are included to trace the reported results. This repository shares summary results only.
+The steps below document the original Excel workbook. Sheet names are included to trace the reported results. The report names below refer to the original XLMiner run.
 
 1. Compare **Clean_Dataset (Original)** with **Dataset (Cleaned)**. I reviewed missing values and unusual fares, retained plausible extremes and excluded row ID and flight number from modeling. Airline and cabin class were constant.
 2. Review **Correlation Table**. The 21 predictors include 19 binary indicators for route, departure and arrival times, and stops, plus duration and days until departure. Night and late-night arrivals share the same encoding.
@@ -34,6 +40,6 @@ The steps below document the original Excel workbook. Sheet names are included t
 
 The first split in **RT_BestTree1** separated departures within 14 days (average training fare ₹8,122) from departures at least 15 days away (₹5,313). This association helps explain the predictive value of booking time. It does not establish how much a traveler would save by booking the same flight earlier.
 
-## Credits
+![Regression tree showing the booking window and duration splits](images/regression-tree.png)
 
-ISDS 474 team: Otabek Buranov, Nelson Pham, Selena Chik, Martin Miller, Dominick Maloney and Isaac Lee. The slide preview comes from slide 14 of our original presentation.
+Screenshots from our ISDS 474 group presentation, slides 7, 14 and 19.
