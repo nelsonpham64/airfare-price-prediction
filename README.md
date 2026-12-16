@@ -2,7 +2,7 @@
 
 How well can route, schedule and booking lead time predict a SpiceJet economy fare? **K-nearest neighbors reduced validation RMSE by 30.2%** compared with linear regression across the same 3,604 validation listings.
 
-[Portfolio case study](https://nelsonpham64.github.io/airfare-project.html) · [Excel workbook](data/Airfare.xlsx) · [Validation metrics (CSV)](results/model-comparison.csv)
+[Portfolio case study](https://nelsonpham64.github.io/airfare-project.html) · [Original Excel workbook (55 sheets)](data/Clean_Dataset.xlsx) · [Validation metrics (CSV)](results/model-comparison.csv)
 
 ## My contribution
 
@@ -22,13 +22,13 @@ The original slides attribute the tree’s validation scores to linear regressio
 
 ## Data and screenshots
 
-The [original listings](data/flights.csv) and [encoded predictors and prices](data/encoded.csv) contain all 9,011 observations used for modeling. The compact Excel workbook includes both datasets and a validation summary. It omits the add-in’s generated reports and stored models.
+The [original listings](data/flights.csv) and [encoded predictors and prices](data/encoded.csv) contain all 9,011 observations used for modeling. Download the original workbook to inspect the data partition, regression coefficients, validation scores, decision trees and stored XLMiner models.
 
 ![Distribution plots for duration, price and days until departure](images/distributions.png)
 
 ## Follow the analysis
 
-The steps below document the original Excel workbook. Sheet names are included to trace the reported results. The report names below refer to the original XLMiner run.
+Open the workbook in Excel to review the saved reports. Rerunning the models requires the XLMiner add-in.
 
 1. Compare **Clean_Dataset (Original)** with **Dataset (Cleaned)**. I reviewed missing values and unusual fares, retained plausible extremes and excluded row ID and flight number from modeling. Airline and cabin class were constant.
 2. Review **Correlation Table**. The 21 predictors include 19 binary indicators for route, departure and arrival times, and stops, plus duration and days until departure. Night and late-night arrivals share the same encoding.
